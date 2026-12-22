@@ -10,6 +10,11 @@ const team = [
     years: "15+ år",
   },
   {
+    name: "Christian Johansson",
+    role: "Inköpschef",
+    bio: "Ansvarig för inköp och upphandling av underentreprenörer. Tar in och jämför offerter och håller kontakten med leverantörer genom projektet.",
+  },
+  {
     name: "Alexandra Eriksson Antfolk",
     role: "Controller",
     bio: "Ansvarig för nyckeltal, kassaflöde och projektuppföljning. Säkerställer ekonomisk kvalitet genom hela projektet.",
@@ -154,7 +159,7 @@ import RelatedServices from "../components/RelatedServices.astro";
                 <div class="w-14 h-14 rounded-full bg-[color:var(--color-ink)] text-white flex items-center justify-center text-base font-semibold">
                   {m.name.split(" ").map((n) => n[0]).join("").slice(0, 2)}
                 </div>
-                <span class="text-[10px] uppercase tracking-[0.18em] text-[color:var(--color-ink-40)] font-semibold">{m.years}</span>
+                {m.years && <span class="text-[10px] uppercase tracking-[0.18em] text-[color:var(--color-ink-40)] font-semibold">{m.years}</span>}
               </div>
               <h3 class="text-lg font-semibold tracking-tight">{m.name}</h3>
               <p class="text-sm text-[color:var(--color-brand-red)] font-medium mb-3">{m.role}</p>
